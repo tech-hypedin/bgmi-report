@@ -425,6 +425,46 @@ h2{font-family:var(--brand);text-transform:uppercase;font-weight:400;font-size:c
 /* LinkedIn posts: no bottom shading or corner bracket over the post text */
 .mz.mq[data-nosound] .vt::before{background-image:linear-gradient(135deg,#ffb45e 12.5px,transparent 13px),linear-gradient(315deg,#ff9932 12.5px,transparent 13px),linear-gradient(90deg,#ff9932,rgba(255,153,50,0));background-size:24px 24px,24px 24px,46% 3px;background-position:0 0,100% 100%,0 100%;background-repeat:no-repeat}
 .mz.mq[data-nosound] .vt::after{display:none}
+/* 5% less empty space between slides (first and last slides still fill the screen) */
+.slide{padding-bottom:82px}.slide::after{bottom:64px}
+.slide:not(.hero):not(.snug):not(#close){min-height:calc(100svh - 11px)}
+@media(max-width:900px){.slide{padding-bottom:75px}}
+@media(max-width:640px){.slide::after{bottom:51px}}
+@media(min-width:641px) and (max-width:1100px) and (orientation:portrait){.slide:not(.hero):not(.snug):not(#close){min-height:calc(100svh - 15px)}}
+.slide.snug{min-height:48.5svh;padding-bottom:36px}.slide.snug::after{bottom:12px}
+@media(max-width:900px){.slide.snug{padding-bottom:37px}}
+/* phones and tablets: slide 1 character in the middle, behind the text */
+@media(max-width:920px){
+  .hero .heroChar{left:50%;right:auto;max-width:none;opacity:.27!important;transform:translateX(-50%)}
+  .hero .hud .k,.hero .hint{color:#c9c6c1}
+  .hero .heroChar{bottom:8%}
+  .hero{padding-top:98px}.hero .tb{margin-bottom:50px}
+  @media(max-width:640px){.hero .tb{margin-bottom:auto}}
+  .hero .zone{top:20%}
+  .hero .zone{left:50%;right:auto;margin:0;translate:-50% 0}
+}
+/* desktop: a further 10% less empty space between slides */
+@media(min-width:921px){
+  .slide{padding-bottom:63px}.slide::after{bottom:45px}
+  .slide:not(.hero):not(.snug){min-height:calc(100svh - 31px)!important}
+  .slide.snug{min-height:46.8svh;padding-top:84px;padding-bottom:30px}
+  #s2-tdm.slide{padding-top:94px}#s2-tdm.slide::before{top:76px}
+  #close.slide{min-height:calc(100svh - 55px)!important}
+  .slide.snug::before{top:66px}.slide.snug::after{bottom:6px}
+}
+/* phones and small tablets: a further 30% less empty space between slides. Slides stay taller than 42svh, which the slide counter needs. */
+@media(max-width:920px){
+  .slide{padding-top:74px;padding-bottom:43px}.slide::before{top:63px}.slide::after{bottom:20px}
+  .slide:not(.hero):not(.snug){min-height:calc(100svh - 120px)!important}
+  .slide.snug{padding-top:74px;padding-bottom:16px}.slide.snug::before{top:63px}.slide.snug::after{bottom:2px}
+  .slide.hero{padding-top:98px}.slide.hero::before{top:80px}
+}
+@media(max-width:640px){
+  .slide:not(.hero):not(.snug){min-height:60svh!important}
+  .slide.hero{min-height:calc(100svh - 52px)}
+  .hero .tb{margin-bottom:clamp(0px,calc((100svh - 760px)/2),85px)}
+  .hero .heroChar{bottom:auto;top:18svh;height:74svh}
+}
 </style>
 </head>
 <body>
