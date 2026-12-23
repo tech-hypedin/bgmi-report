@@ -470,6 +470,9 @@ h2{font-family:var(--brand);text-transform:uppercase;font-weight:400;font-size:c
 #s1-cohort .spot .lab{display:flex;flex-direction:column;justify-content:space-between;gap:7px;padding:2px 0 3px}
 #s1-cohort .spot .lab .t{font-size:clamp(1.1rem,1.6vw,1.5rem);white-space:nowrap}
 #s1-cohort .spot .lab .s{margin-top:0;line-height:1}
+/* scoreboard: number and words are one piece of text in the Output column */
+@media(min-width:901px){.board.all .brow{grid-template-columns:1.4fr .65fr 1.45fr 1.2fr}}
+@media(max-width:900px){.board.all .brow .op{grid-column:1/-1;grid-row:auto}}
 </style>
 </head>
 <body>
@@ -1039,19 +1042,19 @@ const reduce=matchMedia('(prefers-reduced-motion:reduce)').matches;
 
 /* ============ DATA ============ */
 const BOARD=[
- {n:'Livik Lockdown',t:'1',d:'Livik matches organised',o:'450+'},
+ {n:'Livik Lockdown',t:'1',d:'Livik matches organised',o:'360+ matches played'},
  {n:'Booster · Cohort Connect',t:'1',d:'Students in group-play documentation',o:'300–400'},
- {n:'TDM / WOW Battleground',t:'2',d:'TDM matches played',o:'650+'},
+ {n:'TDM / WOW Battleground',t:'2',d:'TDM matches played',o:'650+ matches played'},
  {n:'Offline Activation',t:'2',d:'Group-play photo &amp; video documentation',o:'1.2k+'},
- {n:'Booster · Squad Signups',t:'2',d:'Cohort signups and communities',o:'300+'},
+ {n:'Booster · Squad Signups',t:'2',d:'Cohort signups and communities',o:'1,740+ players added'},
  {n:'Booster · Flex',t:'2',d:'BGMI merch showcased on campus',o:'TBC'},
- {n:'Booster · Welcome Kit Unboxing Reel',t:'2',d:'Instagram reel of Welcome Kit',o:'54k+'},
- {n:'WOW Challenge',t:'2',d:'WOW maps gameplay',o:'TBC'},
- {n:'Custom Classic Matches',t:'3',d:'Custom classic matches played',o:'TBC'},
+ {n:'Booster · Welcome Kit Unboxing Reel',t:'2',d:'Instagram reel of Welcome Kit',o:'54k+ reel views'},
+ {n:'WOW Challenge',t:'2',d:'WOW maps gameplay',o:'35+ matches played'},
+ {n:'Custom Classic Matches',t:'3',d:'Custom classic matches played',o:'140+ matches played'},
  {n:'BGMI Campus MVP LinkedIn Post',t:'3',d:'LinkedIn posts by Campus MVPs',o:'TBC'},
- {n:'My BGMI MVP Journey (Reel)',t:'3',d:'Views on MVP journey Reels',o:'3.8k+'},
- {n:'Capture the Clutch',t:'1, 2 &amp; 3',d:'Gameplay reel views',o:'340k+'},
- {n:'Recruit the Squad',t:'1 &amp; 3',d:'Players recruited (Season 1; Season 3 to be added)',o:'1,300+'},
+ {n:'My BGMI MVP Journey (Reel)',t:'3',d:'Views on MVP journey Reels',o:'5k+ reel views'},
+ {n:'Capture the Clutch',t:'1, 2 &amp; 3',d:'Gameplay reel views',o:'540k+ reel views'},
+ {n:'Recruit the Squad',t:'1 &amp; 3',d:'Players recruited',o:'2k+ players recruited'},
 ];
 const REELCARDS=[
  {ic:'video',h:'240+ Original Assets',p:'Reels created and published through the official BGMI Campus MVP Instagram handle, in accordance with the Season 2 task guidelines and approval process.'},
