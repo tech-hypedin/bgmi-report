@@ -474,6 +474,8 @@ h2{font-family:var(--brand);text-transform:uppercase;font-weight:400;font-size:c
 @media(min-width:901px){.board.all .brow{grid-template-columns:1.4fr .65fr 1.45fr 1.2fr}}
 @media(max-width:900px){.board.all .brow .op{grid-column:1/-1;grid-row:auto}}
 @media(min-width:901px){#s3-linkedin .bullets.row3{grid-template-columns:1fr 1fr}}
+/* slide 3 is shorter since three rows were removed: keep the same space around it */
+@media(min-width:921px){#scoreboard.slide{min-height:calc(100svh - 155px)!important}}
 </style>
 </head>
 <body>
@@ -538,7 +540,7 @@ h2{font-family:var(--brand);text-transform:uppercase;font-weight:400;font-size:c
   <h2 class="rv">Live Across <span class="o">61 College Campuses</span></h2>
   <p class="sub wide rv" style="--d:.08s">College campuses live across Seasons 1, 2 and 3 of the program.</p>
   <div class="zones">
-    <div class="zn" style="--d:.1s"><h4>Seasons 1–3<span class="mono">61</span></h4><ul><li>Amity University</li><li>ASM</li><li>Chennai Institute of Technology</li><li>Chitkara University</li><li>Dr B R Ambedkar NIT, Jalandhar</li><li>GLA University, Mathura</li><li>IIIT Delhi</li><li>IIMT Group of Colleges, Greater Noida</li><li>IIMT University, Meerut</li><li>IIT (BHU) Varanasi</li><li>IIT Bombay</li><li>IIT Delhi</li><li>IIT Dharwad</li><li>IIT Gandhinagar</li><li>IIT Guwahati</li><li>IIT Hyderabad</li><li>IIT Indore</li><li>IIT (ISM) Dhanbad</li><li>IIT Jodhpur</li><li>IIT Kanpur</li><li>IIT Kharagpur</li><li>IIT Madras</li><li>IIT Mandi</li><li>IIT Patna</li><li>IIT Roorkee</li><li>IIT Ropar</li><li>IITM College of Engineering</li><li>KIIT University</li><li>KPR College of Arts Science and Research</li><li>Lovely Professional University</li><li>MANIT Bhopal</li><li>MIT ADT University, Pune</li><li>MNIT Jaipur</li><li>NIT Allahabad</li><li>NIT Andhra Pradesh</li><li>NIT Arunachal Pradesh</li><li>NIT Calicut</li><li>NIT Delhi</li><li>NIT Durgapur</li><li>NIT Goa</li><li>NIT Hamirpur</li><li>NIT Jamshedpur</li><li>NIT Karnataka, Surathkal</li><li>NIT Kurukshetra</li><li>NIT Meghalaya</li><li>NIT Mizoram</li><li>NIT Nagaland</li><li>NIT Patna</li><li>NIT Raipur</li><li>NIT Rourkela</li><li>NIT Sikkim</li><li>NIT Silchar</li><li>NIT Srinagar</li><li>NIT Tiruchirappalli</li><li>NIT Uttarakhand</li><li>NMIMS</li><li>NMIMS Chandigarh</li><li>NMIMS Hyderabad</li><li>PES University</li><li>SVNIT Surat</li><li>VNIT Nagpur</li></ul></div>
+    <div class="zn" style="--d:.1s"><h4><span class="mono" style="margin-left:auto">61</span></h4><ul><li>Amity University</li><li>ASM</li><li>Chennai Institute of Technology</li><li>Chitkara University</li><li>Dr B R Ambedkar NIT, Jalandhar</li><li>GLA University, Mathura</li><li>IIIT Delhi</li><li>IIMT Group of Colleges, Greater Noida</li><li>IIMT University, Meerut</li><li>IIT (BHU) Varanasi</li><li>IIT Bombay</li><li>IIT Delhi</li><li>IIT Dharwad</li><li>IIT Gandhinagar</li><li>IIT Guwahati</li><li>IIT Hyderabad</li><li>IIT Indore</li><li>IIT (ISM) Dhanbad</li><li>IIT Jodhpur</li><li>IIT Kanpur</li><li>IIT Kharagpur</li><li>IIT Madras</li><li>IIT Mandi</li><li>IIT Patna</li><li>IIT Roorkee</li><li>IIT Ropar</li><li>IITM College of Engineering</li><li>KIIT University</li><li>KPR College of Arts Science and Research</li><li>Lovely Professional University</li><li>MANIT Bhopal</li><li>MIT ADT University, Pune</li><li>MNIT Jaipur</li><li>NIT Allahabad</li><li>NIT Andhra Pradesh</li><li>NIT Arunachal Pradesh</li><li>NIT Calicut</li><li>NIT Delhi</li><li>NIT Durgapur</li><li>NIT Goa</li><li>NIT Hamirpur</li><li>NIT Jamshedpur</li><li>NIT Karnataka, Surathkal</li><li>NIT Kurukshetra</li><li>NIT Meghalaya</li><li>NIT Mizoram</li><li>NIT Nagaland</li><li>NIT Patna</li><li>NIT Raipur</li><li>NIT Rourkela</li><li>NIT Sikkim</li><li>NIT Silchar</li><li>NIT Srinagar</li><li>NIT Tiruchirappalli</li><li>NIT Uttarakhand</li><li>NMIMS</li><li>NMIMS Chandigarh</li><li>NMIMS Hyderabad</li><li>PES University</li><li>SVNIT Surat</li><li>VNIT Nagpur</li></ul></div>
   </div>
 </section>
 
@@ -587,7 +589,7 @@ h2{font-family:var(--brand);text-transform:uppercase;font-weight:400;font-size:c
   <div class="wkhead">
     <div>
     <div class="spot">
-      <div class="big mono">54k+</div>
+      <div class="big mono">55k+</div>
       <div class="lab"><div class="t">Social views achieved in<br/>Welcome Kit Reel</div><div class="s">60 group-play documentations</div></div>
     </div>
     <p class="sub rv" style="--d:.1s">Instagram Reels showcased BGMI Welcome Kits through unboxing moments, merchandise showcases, and Campus MVP experiences. The content amplified excitement around the program, <b> strengthened visibility within campus gaming communities,</b> and created a sense of FOMO among other students, inspiring them to be part of the BGMI Campus MVP community.</p>
@@ -1040,16 +1042,13 @@ const reduce=matchMedia('(prefers-reduced-motion:reduce)').matches;
 
 /* ============ DATA ============ */
 const BOARD=[
- {n:'Livik Lockdown',t:'1',d:'Livik matches organised',o:'360+ matches played'},
- {n:'Booster · Cohort Connect',t:'1',d:'Students in group-play documentation',o:'300–400'},
- {n:'TDM / WOW Battleground',t:'2',d:'TDM matches played',o:'650+ matches played'},
+ {n:'Livik Lockdown',t:'1',d:'Livik matches organised',o:'363 matches played'},
+ {n:'TDM / WOW Battleground',t:'2',d:'TDM matches played',o:'651 matches played'},
  {n:'Offline Activation',t:'2',d:'Group-play photo &amp; video documentation',o:'1.2k+'},
  {n:'Booster · Squad Signups',t:'2',d:'Cohort signups and communities',o:'1,740+ players added'},
- {n:'Booster · Flex',t:'2',d:'BGMI merch showcased on campus',o:'TBC'},
- {n:'Booster · Welcome Kit Unboxing Reel',t:'2',d:'Instagram reel of Welcome Kit',o:'54k+ reel views'},
- {n:'WOW Challenge',t:'2',d:'WOW maps gameplay',o:'35+ matches played'},
- {n:'Custom Classic Matches',t:'3',d:'Custom classic matches played',o:'140+ matches played'},
- {n:'BGMI Campus MVP LinkedIn Post',t:'3',d:'LinkedIn posts by Campus MVPs',o:'TBC'},
+ {n:'Booster · Welcome Kit Unboxing Reel',t:'2',d:'Instagram reel of Welcome Kit',o:'55k+ reel views'},
+ {n:'WOW Challenge',t:'2',d:'WOW maps gameplay',o:'39 matches played'},
+ {n:'Custom Classic Matches',t:'3',d:'Custom classic matches played',o:'149 matches played'},
  {n:'My BGMI MVP Journey (Reel)',t:'3',d:'Views on MVP journey Reels',o:'5k+ reel views'},
  {n:'Capture the Clutch',t:'1, 2 &amp; 3',d:'Gameplay reel views',o:'540k+ reel views'},
  {n:'Recruit the Squad',t:'1 &amp; 3',d:'Players recruited',o:'2k+ players recruited'},
